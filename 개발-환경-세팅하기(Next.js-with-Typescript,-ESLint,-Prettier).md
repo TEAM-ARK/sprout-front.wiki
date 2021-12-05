@@ -152,7 +152,7 @@ rules: {
 ```
 
 # 참고
-[타입스크립트 수동 설치 방법](https://github.com/vercel/next.js/tree/canary/examples/with-typescript])   
+[타입스크립트 수동 설치 방법](https://github.com/vercel/next.js/tree/canary/examples/with-typescript)   
 [ESLint 설명](https://tech.kakao.com/2019/12/05/make-better-use-of-eslint/)   
 [ESLint 사용 이유](https://anywaydevlog.tistory.com/10)   
 [안티 패턴](https://ui.toast.com/fe-guide/ko_ANTI-PATTERN)   
