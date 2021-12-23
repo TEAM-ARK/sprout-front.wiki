@@ -1,4 +1,4 @@
-# Ant Design 설치하기
+# Ant Design 적용하기
 
 1. `npm i antd`로 ant design을 설치해줍니다. 
 2. Typescript가 적용된 경우라면 _app.tsx 혹은 _app.jsx에 수동으로 antd 스타일시트를 import 해줍니다. 이 코드를 추가해줘야 Ant Design이 제대로 적용됩니다.   
